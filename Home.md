@@ -4,4 +4,4 @@
 
 >If you have any questions or suggestions, feel free to create an [issue](https://github.com/wkxjc/Kotlin-leetcode/issues).
 
->If it saves you a little time, click a star will encourage me!
+>If it saves you a little time, click a :sparkles: star will encourage me!
